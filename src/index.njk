@@ -25,7 +25,7 @@ permalink: index.html
         <a class="mark" href="#top" aria-label="{{ settings.site_name }} home"><img class="site-logo" src="{{ settings.logo }}" alt="{{ settings.logo_alt }}"></a>
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span><span></span><span class="sr-only">Menu</span></button>
         <nav id="primary-nav" aria-label="Primary navigation">
-          <a href="#about">About</a><a href="#teams">Teams</a><a href="#season">Season</a><a href="#coaches">Coaching</a><a href="/coaching-resources/">Library</a><a href="#fees">Fees</a><a href="#faq">FAQ</a>
+          <a href="#about">About</a><a href="#teams">Teams</a><a href="#season">Season</a><a href="#leadership">Leadership</a><a href="/coaching-resources/">Library</a><a href="#fees">Fees</a><a href="#faq">FAQ</a>
           <a class="mobile-nav-contact" href="#contact">Get updates</a>
         </nav>
         <a class="button button-small" href="#contact">Get updates</a>
@@ -141,8 +141,18 @@ permalink: index.html
       </div>
     </section>
 
-    <section class="coach-section" id="coaches">
+    <section class="coach-section" id="leadership">
       <div class="shell coach-heading"><p class="section-number light">Leadership</p></div>
+      <div class="shell leadership-board" aria-labelledby="leadership-board-title">
+        <h2 id="leadership-board-title">Leadership Board</h2>
+        <div class="board-grid">
+          <article class="board-member"><h3>BJ Pickard</h3></article>
+          <article class="board-member"><h3>Kelsey Nohre</h3></article>
+          <article class="board-member"><h3>Andrea Palmen</h3></article>
+          <article class="board-member"><h3>Emily Carr</h3></article>
+          <article class="board-member"><h3>Holly Pickard</h3></article>
+        </div>
+      </div>
       <div class="shell coach-grid">
         <div class="coach-photo"><img src="{{ coach.image }}" alt="{{ coach.image_alt }}"></div>
         <div class="coach-content">
@@ -178,10 +188,10 @@ permalink: index.html
     </section>
 
     <section class="section faq-section" id="faq">
-      <div class="shell split">
-        <div><p class="section-number">Good to know</p><h2>FAQ</h2></div>
+      <div class="shell">
+        <div class="faq-heading"><p class="section-number">Good to know</p><h2>FAQ</h2></div>
         <div class="faq-list">
-          {% for item in faqs %}<details{% if loop.first %} open{% endif %}><summary>{{ item.question }}<span aria-hidden="true">+</span></summary><p>{{ item.answer }}</p></details>{% endfor %}
+          {% for item in faqs %}<details><summary>{{ item.question }}<span aria-hidden="true">+</span></summary><p>{{ item.answer }}</p></details>{% endfor %}
         </div>
       </div>
     </section>
